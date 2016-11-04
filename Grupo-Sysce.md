@@ -1,9 +1,14 @@
                        Bienvenido a Sysce (Sistema academico de registro y asistencia)
 Integrantes 👍 
+
 -Jose Miguel Pantigoso Puraca
+
 -William QC
+
 -Jorge Yapo
+
 -Lesly Chahuara
+
 -Jhonny Peralta
 
 
